@@ -4,7 +4,7 @@
 
 **Team Details:**
 
-**Team Members:** Shivam Sharma (221016), Taneshwar Kumar Meena (221124) and Aryan Satyaprakash (220228)  ![](Aspose.Words.45ce0e4b-eb3d-40ea-b0e6-2576a8cfbb55.002.png)
+**Solo Project: Harsh Verma**
 
 **Project Aim** 
 
